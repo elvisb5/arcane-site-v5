@@ -93,7 +93,7 @@ export const CASE_STUDIES = [
     title: 'Horizon Tech Summit — Captation & Aftermovie',
     client: 'Horizon Group',
     year: '2026',
-    image: '/media/evenement-stage.webp',
+    image: `${import.meta.env.BASE_URL}media/evenement-stage.webp`,
     summary:
       'Couverture complète sur 2 jours avec équipe de 3 cadreurs/photographes, interviews VIP et montage express livré le soir même pour LinkedIn et Instagram.',
     metrics: ['450+ photos retouchées', '1 aftermovie 4K + 6 Reels', '120k vues organiques'],
@@ -105,7 +105,7 @@ export const CASE_STUDIES = [
     title: 'Nova Architecture — Identité & Lancement Corporate',
     client: 'Nova Studio',
     year: '2026',
-    image: '/media/com-studio.webp',
+    image: `${import.meta.env.BASE_URL}media/com-studio.webp`,
     summary:
       "Refonte complète du discours de marque, direction artistique des supports de présentation et déploiement d'une campagne B2B multi-canaux.",
     metrics: ['Plateforme de marque', 'Kit presse & plaquette', '+65% demandes entrantes'],
@@ -117,7 +117,7 @@ export const CASE_STUDIES = [
     title: 'Kinetik Logistics — Campagne Marque Employeur',
     client: 'Kinetik',
     year: '2025',
-    image: '/media/recrutement-team.webp',
+    image: `${import.meta.env.BASE_URL}media/recrutement-team.webp`,
     summary:
       'Série de vidéos métiers immersives couplée à une campagne de sourcing ciblée pour recruter 18 profils cadres et opérationnels en 6 semaines.',
     metrics: ['18 postes pourvus', '320+ candidatures ciblées', 'Délai réduit de 40%'],
@@ -129,7 +129,7 @@ export const CASE_STUDIES = [
     title: 'Maison Vermeil — Social Media 360° & Reels',
     client: 'Maison Vermeil',
     year: '2026',
-    image: '/media/social-creator.webp',
+    image: `${import.meta.env.BASE_URL}media/social-creator.webp`,
     summary:
       'Direction créative mensuelle, tournages studio trimestriels, gestion quotidienne de 4 comptes et pilotage des campagnes d’acquisition locale.',
     metrics: ['20 contenus / mois', '+14k abonnés en 4 mois', 'ROAS 4,2x sur Meta Ads'],
